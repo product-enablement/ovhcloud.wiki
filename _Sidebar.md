@@ -11,7 +11,7 @@
 
 ### 🛡️ Advanced Architecture & Security
 
-* 🧱 [[Public Cloud Compute Firewalls (NGFW & vRack)]] ·
+* 🧱 [[Public Cloud Compute Firewalls]] ·
 
 ---
 
